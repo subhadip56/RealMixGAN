@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2025 Subhadip Malakar
+Copyright (c) 2025 Subhadip Malakar, Ankit Sen, Arghya Daw, Sayan Biswas
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,16 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+IEEE Summer Internship 2025
+RealMixGAN: Accelerating GAN Convergence by Leaking Real Data Distribution into the Latent Space
+
+Project developed under the mentorship of Dr. Sumanta Ray
+Institution: IEEE Summer Internship Program 2025
+
+For academic citations, please refer to:
+Malakar, S., Sen, A., Daw, A., & Biswas, S. (2025). RealMixGAN: Accelerating GAN 
+Convergence by Leaking Real Data Distribution into the Latent Space. 
+IEEE Summer Internship 2025.
